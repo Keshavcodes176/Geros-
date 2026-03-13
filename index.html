@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Goyal Family Store</title>
+
+<style>
+/* ... (आपका पुराना CSS यहाँ रहेगा) ... */
+body{ font-family: Arial, sans-serif; margin:0; background:#f4f6f9; }
+header{ background:#0f7b4d; color:white; text-align:center; padding:20px; }
+nav{ background:#0c5f3a; padding:10px; text-align:center; }
+nav a{ color:white; text-decoration:none; margin:15px; font-weight:bold; }
+.hero{ background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1604719312566-8912e9c8a213'); background-size:cover; color:white; padding:70px; text-align:center; }
+.section{ padding:40px; text-align:center; }
+.store-img{ width:90%; max-width:500px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2); }
+.products{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; margin-top:20px; }
+.card{ background:white; padding:20px; border-radius:10px; box-shadow:0 3px 8px rgba(0,0,0,0.1); transition: 0.3s; }
+.card:hover { transform: translateY(-5px); } /* हल्का सा एनीमेशन */
+footer{ background:#0c5f3a; color:white; text-align:center; padding:15px; }
+.whatsapp{ position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:12px 20px; border-radius:30px; text-decoration:none; font-weight:bold; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>The Goyal Family Store</h1>
+    <p>Your Trusted Grocery Store in Shivpuri</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h2>Fresh Grocery & Daily Essentials</h2>
+    <p>Quality products for your family</p>
+</div>
+
+<section class="section" id="products">
+    <h2>Our Products (हमारे उत्पाद)</h2>
+    
+    <div class="products">
+        <!-- Aata and Grains -->
+        <div class="card">
+            <h3>🌾 आशीर्वाद आटा (Aata)</h3>
+            <p>Fresh & Pure Wheat Flour</p>
+        </div>
+
+        <!-- Biscuits -->
+        <div class="card">
+            <h3>🍪 बिस्कुट (Biscuits)</h3>
+            <p>Parle-G, Oreo, Good Day & More</p>
+        </div>
+
+        <!-- Soap -->
+        <div class="card">
+            <h3>🧼 साबुन (Soaps)</h3>
+            <p>Bath Soaps & Detergent Cakes</p>
+        </div>
+
+        <!-- Shampoo -->
+        <div class="card">
+            <h3>🧴 शैम्पू (Shampoo)</h3>
+            <p>Sunsilk, Clinic Plus, Dove</p>
+        </div>
+
+        <!-- Tea & Sugar -->
+        <div class="card">
+            <h3>☕ चाय और चीनी</h3>
+            <p>Tea Leaves, Sugar & Jaggery</p>
+        </div>
+
+        <!-- Spices -->
+        <div class="card">
+            <h3>🌶️ मसाले (Spices)</h3>
+            <p>MDH, Everest & Local Spices</p>
+        </div>
+
+        <!-- Household Items -->
+        <div class="card">
+            <h3>🧽 क्लीनिंग का सामान</h3>
+            <p>Floor Cleaners & Dishwash</p>
+        </div>
+
+        <!-- Cooking Oil -->
+        <div class="card">
+            <h3>🛢️ रिफाइंड और तेल</h3>
+            <p>Fortune, Dhara & Mustard Oil</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Shivpuri, Madhya Pradesh</p>
+    <p>📞 <a href="tel:919876543210" style="color:#0f7b4d; font-weight:bold;">+91 98765-43210</a></p>
+    <div class="map">
+        <iframe src="https://www.google.com/maps?q=Shivpuri+Madhya+Pradesh&output=embed" width="100%" height="300" style="border:0;"></iframe>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 The Goyal Family Store | Built by Hacker224799</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919876543210">💬 WhatsApp Order</a>
+
+</body>
+</html>
